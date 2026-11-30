@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Paras Patil - Portfolio</title>
+    <title>Paras Patil - Full Stack Software Engineer | AI & Enterprise Systems</title>
+    <meta name="description" content="Portfolio of Paras Patil - MCA Graduate & Full Stack Software Engineer specializing in fault-tolerant enterprise platforms, grounded AI/RAG architectures, and scalable microservices.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
@@ -374,6 +375,146 @@
             transform: translateY(-2px);
         }
 
+        .project-card-actions {
+            display: flex;
+            gap: 0.85rem;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 1.5rem;
+        }
+
+        .project-card-actions .btn-source-code {
+            margin-top: 0;
+        }
+
+        .btn-live-demo {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 0.6rem 1.35rem;
+            border-radius: 100px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            background: var(--primary);
+            color: var(--surface);
+            border: 1px solid var(--primary);
+            box-shadow: 0 4px 15px rgba(58, 90, 64, 0.15);
+        }
+
+        .btn-live-demo:hover {
+            background: var(--secondary);
+            border-color: var(--secondary);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(58, 90, 64, 0.25);
+            color: var(--surface);
+        }
+
+        .archive-section {
+            padding: 4rem 0;
+        }
+
+        .archive-accordion {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: var(--radius-lg);
+            padding: 2rem 2.5rem;
+            box-shadow: var(--shadow-soft);
+            transition: var(--transition);
+        }
+
+        .archive-summary {
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 1.15rem;
+            color: var(--ink);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            user-select: none;
+            list-style: none;
+        }
+
+        .archive-summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .archive-summary:hover {
+            color: var(--primary);
+        }
+
+        .archive-accordion[open] .chevron {
+            transform: rotate(180deg);
+        }
+
+        .chevron {
+            transition: transform 0.3s ease;
+            font-size: 0.9rem;
+            color: var(--primary);
+        }
+
+        .archive-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.75rem;
+            margin-top: 2rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid var(--border);
+        }
+
+        .archive-card {
+            background: var(--card-bg);
+            padding: 1.8rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--border);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: var(--transition);
+        }
+
+        .archive-card:hover {
+            border-color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .archive-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.4rem;
+            color: var(--ink);
+        }
+
+        .archive-card .archive-year {
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: var(--secondary);
+            background: rgba(88, 129, 87, 0.1);
+            padding: 0.15rem 0.5rem;
+            border-radius: 100px;
+            display: inline-block;
+            margin-bottom: 0.75rem;
+        }
+
+        .archive-card p {
+            font-size: 0.9rem;
+            color: var(--ink-light);
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+
+        .archive-card .tech-stack {
+            margin-bottom: 1.2rem;
+            gap: 0.4rem;
+        }
+
+        .archive-card .tech-pill {
+            font-size: 0.75rem;
+            padding: 0.25rem 0.75rem;
+        }
+
         .project-year {
             font-size: 0.8rem;
             font-weight: 600;
@@ -403,36 +544,73 @@
             line-height: 1.8;
         }
 
+        .executive-summary {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            margin-top: 1.5rem;
+        }
+
+        .summary-item {
+            font-size: 0.96rem;
+            line-height: 1.7;
+            color: var(--ink-light);
+            padding: 0.9rem 1.25rem;
+            background: var(--card-bg);
+            border-radius: var(--radius-sm);
+            border-left: 3px solid var(--primary);
+            box-shadow: 0 4px 15px rgba(47, 62, 70, 0.03);
+            border-top: 1px solid var(--border);
+            border-right: 1px solid var(--border);
+            border-bottom: 1px solid var(--border);
+        }
+
+        .summary-item strong {
+            color: var(--ink);
+        }
+
+        .education-wrapper {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
         .edu-card {
             background: var(--surface);
-            padding: 3rem;
+            padding: 2.2rem 2.5rem;
             border-radius: var(--radius-lg);
             box-shadow: var(--shadow-soft);
             position: relative;
             overflow: hidden;
             border: 1px solid var(--border);
-            transition: background-color 0.4s ease, border-color 0.4s ease;
+            transition: background-color 0.4s ease, border-color 0.4s ease, transform 0.3s ease;
+        }
+
+        .edu-card:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-hover);
         }
 
         .edu-card h3 {
-            font-size: 1.5rem;
-            margin-bottom: 0.75rem;
+            font-size: 1.35rem;
+            margin-bottom: 0.5rem;
             color: var(--primary);
         }
 
         .edu-card .uni {
-            font-size: 1.1rem;
-            margin-bottom: 2rem;
+            font-size: 1rem;
+            margin-bottom: 1.25rem;
         }
 
         .edu-card .cgpa {
             display: inline-block;
-            padding: 0.6rem 1.2rem;
+            padding: 0.45rem 1rem;
             background: var(--bg-color);
             color: var(--secondary);
             border-radius: 100px;
             font-weight: 600;
-            font-size: 0.95rem;
+            font-size: 0.9rem;
+            border: 1px solid var(--border);
         }
 
         /* Skills Section (Pills) */
@@ -1332,8 +1510,8 @@
         <div class="container hero-content">
             <p class="greeting">Hello, I am</p>
             <h1>Paras Patil</h1>
-            <h3 id="typewriter-text">Computer Science Graduate & Full Stack Developer</h3>
-            <p class="tagline">“Strong hands-on experience in Full Stack Development, Cloud Computing (GCP), and Database Systems through real-world projects like AgriMeds, Cine Book, and LIFE App.”</p>
+            <h3 id="typewriter-text">Full Stack Software Engineer | AI & Intelligent Automation | Enterprise Systems</h3>
+            <p class="tagline">“MCA Graduate & Aspiring Software Engineer focused on engineering <b>fault-tolerant enterprise platforms</b>, <b>grounded AI/RAG architectures</b>, and <b>scalable RESTful microservices</b>.”</p>
             <div class="btn-group">
                 <a href="#projects" class="btn btn-primary">View Projects</a>
                 <a href="#contact" class="btn btn-outline">Let's Connect</a>
@@ -1346,12 +1524,27 @@
         <div class="container split-section">
             <div class="about-text">
                 <h2>About Me</h2>
-                <p>I am a Bachelor of Computer Science graduate with a CGPA of 9.06, specializing in web development, database systems, and software engineering.</p>
-                <p>I enjoy building full-stack applications, solving real-world problems, and creating scalable systems using modern technologies. My approach combines clean code practices with a strong focus on user experience.</p>
+                <p>I am an <strong>MCA Graduate</strong> and Full Stack Software Engineer focused on designing responsive UI architectures, resilient REST APIs, relational/spatial database models, and local/cloud AI inference systems.</p>
+                <div class="executive-summary">
+                    <div class="summary-item">
+                        <strong>💻 Engineering Breadth:</strong> Experienced across the full software lifecycle — from designing responsive UI architectures and resilient REST APIs to relational/spatial database design, local & cloud AI inference, and cloud deployment.
+                    </div>
+                    <div class="summary-item">
+                        <strong>🧠 AI & Modern Systems:</strong> Actively building <b>Retrieval-Augmented Generation (RAG)</b> systems, computer vision pipelines (YOLOv8, MobileNet), and document verification engines.
+                    </div>
+                    <div class="summary-item">
+                        <strong>🏢 Enterprise Stack:</strong> Strong fundamentals in <b>.NET (C#)</b>, <b>Java (Spring Boot 3)</b>, and <b>Python (FastAPI)</b> with multi-tenant relational schemas (PostgreSQL, SQL Server).
+                    </div>
+                </div>
             </div>
             
             <div class="education-wrapper">
                 <h2>Education</h2>
+                <div class="edu-card">
+                    <h3>Master of Computer Applications</h3>
+                    <p class="uni">Postgraduate Degree (MCA)</p>
+                    <span class="cgpa">Enterprise Systems & AI</span>
+                </div>
                 <div class="edu-card">
                     <h3>Bachelor of Computer Science</h3>
                     <p class="uni">Shivaji University (BCS – Entire)</p>
@@ -1368,58 +1561,84 @@
             <div class="skills-container">
                 
                 <div class="skill-group">
-                    <h3>Cloud & DevOps (Google Cloud Arcade)</h3>
+                    <h3>Languages</h3>
                     <div class="skill-pills">
-                        <span class="pill">Google Cloud Platform (GCP)</span>
-                        <span class="pill">Compute Engine</span>
-                        <span class="pill">Cloud Storage</span>
-                        <span class="pill">BigQuery</span>
-                        <span class="pill">IAM</span>
-                        <span class="pill">VPC</span>
-                        <span class="pill">Firewall & Networking</span>
-                        <span class="pill">Cloud Deployment</span>
-                        <span class="pill">Monitoring & Logging</span>
-                    </div>
-                </div>
-
-                <div class="skill-group">
-                    <h3>Full Stack & Web Development</h3>
-                    <div class="skill-pills">
-                        <span class="pill">ASP.NET MVC</span>
-                        <span class="pill">ASP.NET Web Forms</span>
                         <span class="pill">C#</span>
-                        <span class="pill">Entity Framework</span>
-                        <span class="pill">ADO.NET</span>
-                        <span class="pill">HTML & CSS</span>
-                        <span class="pill">Responsive UI Design</span>
-                        <span class="pill">Clean UI/UX</span>
+                        <span class="pill">Java 21</span>
+                        <span class="pill">Python 3.12</span>
+                        <span class="pill">TypeScript</span>
+                        <span class="pill">JavaScript (ES6+)</span>
+                        <span class="pill">SQL</span>
+                        <span class="pill">C++</span>
                     </div>
                 </div>
 
                 <div class="skill-group">
-                    <h3>Database & Data Handling</h3>
+                    <h3>Backend Ecosystem</h3>
                     <div class="skill-pills">
-                        <span class="pill">SQL Server</span>
+                        <span class="pill">Spring Boot 3</span>
+                        <span class="pill">ASP.NET Core</span>
+                        <span class="pill">ASP.NET MVC</span>
+                        <span class="pill">FastAPI</span>
+                        <span class="pill">Node.js</span>
+                        <span class="pill">Express.js</span>
+                        <span class="pill">RESTful APIs</span>
+                        <span class="pill">WebSockets (STOMP / Socket.io)</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Frontend Engineering</h3>
+                    <div class="skill-pills">
+                        <span class="pill">React 19</span>
+                        <span class="pill">Next.js</span>
+                        <span class="pill">Vite</span>
+                        <span class="pill">Tailwind CSS</span>
+                        <span class="pill">HTML5 / CSS3</span>
+                        <span class="pill">Bootstrap</span>
+                        <span class="pill">Redux / Context API</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Databases & ORM</h3>
+                    <div class="skill-pills">
+                        <span class="pill">PostgreSQL</span>
+                        <span class="pill">Microsoft SQL Server</span>
                         <span class="pill">MySQL</span>
-                        <span class="pill">Database Design</span>
-                        <span class="pill">Normalization</span>
-                        <span class="pill">CRUD Operations</span>
-                        <span class="pill">Relationship Management</span>
+                        <span class="pill">SQLite</span>
+                        <span class="pill">Entity Framework Core</span>
+                        <span class="pill">Spring Data JPA</span>
+                        <span class="pill">SQLAlchemy</span>
                     </div>
                 </div>
 
                 <div class="skill-group">
-                    <h3>IoT & Embedded Systems</h3>
+                    <h3>Applied AI & ML</h3>
                     <div class="skill-pills">
-                        <span class="pill">IoT Systems</span>
-                        <span class="pill">ESP8266 NodeMCU</span>
-                        <span class="pill">ESP32-CAM</span>
-                        <span class="pill">Arduino</span>
-                        <span class="pill">Embedded C++</span>
-                        <span class="pill">Sensor Networks</span>
-                        <span class="pill">Hardware Automation</span>
-                        <span class="pill">AI Integration Concept</span>
-                        <span class="pill">Real-Time Monitoring</span>
+                        <span class="pill">RAG Systems</span>
+                        <span class="pill">Ollama (Local LLMs)</span>
+                        <span class="pill">Gemini API</span>
+                        <span class="pill">YOLOv8</span>
+                        <span class="pill">Scikit-learn</span>
+                        <span class="pill">MobileNetV3</span>
+                        <span class="pill">Tesseract OCR</span>
+                        <span class="pill">Pandas / NumPy</span>
+                    </div>
+                </div>
+
+                <div class="skill-group">
+                    <h3>DevOps & Cloud</h3>
+                    <div class="skill-pills">
+                        <span class="pill">Docker</span>
+                        <span class="pill">Git / GitHub</span>
+                        <span class="pill">Render</span>
+                        <span class="pill">Vercel</span>
+                        <span class="pill">Maven</span>
+                        <span class="pill">PlatformIO (IoT)</span>
+                        <span class="pill">Postman</span>
+                        <span class="pill">VS Code</span>
+                        <span class="pill">Visual Studio</span>
                     </div>
                 </div>
 
@@ -1430,215 +1649,295 @@
     <!-- Projects Section -->
     <section id="projects">
         <div class="container">
-            <h2>Selected Works</h2>
+            <h2>Featured Flagship Projects</h2>
             <div class="projects-grid">
                 
-                <!-- Project 1 -->
+                <!-- Flagship 1: VALIDATEX -->
                 <div class="project-card">
-                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
                     <div class="project-header-row">
                         <div class="project-icon-box">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
                         </div>
-                        <h3>LIFE App <span class="project-year">2023</span></h3>
+                        <h3>VALIDATEX <span class="project-year">2026</span></h3>
                     </div>
+                    <p class="project-subtitle" style="margin-top: -1rem; margin-bottom: 1.5rem;">AI-Powered Statutory Document Verification Platform</p>
                     <div class="tech-stack">
-                        <span class="tech-pill">ASP.NET MVC</span>
-                        <span class="tech-pill">C#</span>
-                        <span class="tech-pill">SQL Server</span>
+                        <span class="tech-pill">React 19</span>
+                        <span class="tech-pill">TypeScript</span>
+                        <span class="tech-pill">Node.js</span>
+                        <span class="tech-pill">PostgreSQL</span>
+                        <span class="tech-pill">Gemini API</span>
+                        <span class="tech-pill">Tesseract.js</span>
                     </div>
                     <ul class="project-features">
-                        <li>Health Monitoring & Feedback System</li>
-                        <li>Alert management & Doctor appointment scheduling</li>
-                        <li>Razorpay payment integration</li>
-                        <li>Export reports (PDF / Excel)</li>
+                        <li>Modeled around AICTE institutional accreditation compliance.</li>
+                        <li>Automated OCR ingestion & cross-document validation engine.</li>
+                        <li>Versioned regulatory rule evaluation with discrepancy reporting.</li>
+                        <li>Cryptographic PDF audit reporting with verifiable signature trails.</li>
                     </ul>
-                    <p class="project-outcome"><strong>Outcome:</strong> A full healthcare management web application for monitoring patient interactions and health data.</p>
-                    <a href="https://github.com/Paras2611/LifeWebApp" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    <p class="project-outcome"><strong>Outcome:</strong> Automated compliance verification workflows and eliminated manual discrepancy reviews with cryptographic audit assurance.</p>
+                    <div class="project-card-actions">
+                        <a href="https://github.com/Paras2611/ValidX-AI" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
                 </div>
 
-                <!-- Project 2 -->
+                <!-- Flagship 2: Nyayavanta AI -->
                 <div class="project-card">
-                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 8v16"/><path d="M16 12v12"/><path d="M3 21h18"/><path d="M12 4v4"/><path d="M12 2A2 2 0 0 1 14 4H10A2 2 0 0 1 12 2Z"/><path d="M8 8a4 4 0 0 1 8 0v4H8Z"/></svg>
+                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
                     <div class="project-header-row">
                         <div class="project-icon-box">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 21c-5.5 0-10-4.5-10-10S5.5 1 11 1s10 4.5 10 10"/><path d="M11 1v20"/><path d="M21 11H1"/><path d="m18 16 3-3-3-3"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="m2 16 3-8 3 8c-.87.65-1.92 1-3 1s-2.13-.35-3-1Z"/><path d="M7 21h10"/><path d="M12 3v18"/><path d="M3 7h2c2 0 5-1 7-2 2 1 5 2 7 2h2"/></svg>
                         </div>
-                        <h3>AgriMeds <span class="project-year">2023</span></h3>
+                        <h3>Nyayavanta AI <span class="project-year">2026</span></h3>
                     </div>
+                    <p class="project-subtitle" style="margin-top: -1rem; margin-bottom: 1.5rem;">Evidence-First Indian Legal Research Assistant</p>
                     <div class="tech-stack">
-                        <span class="tech-pill">ASP.NET Web Forms</span>
-                        <span class="tech-pill">C#</span>
-                        <span class="tech-pill">SQL Server</span>
-                        <span class="tech-pill">Entity Framework</span>
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">FastAPI</span>
+                        <span class="tech-pill">React 19</span>
+                        <span class="tech-pill">RAG Systems</span>
+                        <span class="tech-pill">Ollama</span>
+                        <span class="tech-pill">SQLAlchemy</span>
+                        <span class="tech-pill">PostgreSQL</span>
                     </div>
                     <ul class="project-features">
-                        <li>E-commerce system development</li>
-                        <li>Product, order & user management</li>
-                        <li>Entity Framework (DbContext pattern)</li>
-                        <li>Repeater-based UI binding</li>
+                        <li>Hybrid search architecture blending BM25 with dense semantic embeddings.</li>
+                        <li>Indexed Indian Bare Acts & Supreme Court legal precedents.</li>
+                        <li>Claim-level verification with zero hallucination citation grounding.</li>
+                        <li>Offline local LLM execution via Ollama; multilingual support (EN/HI/MR).</li>
                     </ul>
-                    <p class="project-outcome"><strong>Outcome:</strong> Built a complete online medical store system with robust backend-frontend integration and relational database CRUD operations.</p>
-                    <a href="https://github.com/Paras2611/AgriMedsWebApp" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    <p class="project-outcome"><strong>Outcome:</strong> Accelerated complex legal research with verifiable case citations, local data privacy, and multi-lingual accessibility.</p>
+                    <div class="project-card-actions">
+                        <a href="https://github.com/Paras2611/Nyayvanta-Ai" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
                 </div>
 
-                <!-- Project 3 -->
+                <!-- Flagship 3: GramEase -->
                 <div class="project-card">
-                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M17 3v18"/><path d="M3 12h18"/></svg>
+                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
                     <div class="project-header-row">
                         <div class="project-icon-box">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M17 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" x2="21" y1="22" y2="22"/><line x1="6" x2="6" y1="18" y2="11"/><line x1="10" x2="10" y1="18" y2="11"/><line x1="14" x2="14" y1="18" y2="11"/><line x1="18" x2="18" y1="18" y2="11"/><polygon points="12 2 20 7 4 7"/></svg>
                         </div>
-                        <h3>Cine Book <span class="project-year">2024</span></h3>
+                        <h3>GramEase <span class="project-year">2025</span></h3>
                     </div>
+                    <p class="project-subtitle" style="margin-top: -1rem; margin-bottom: 1.5rem;">Digital Gram Panchayat & E-Governance Platform</p>
                     <div class="tech-stack">
-                        <span class="tech-pill">ASP.NET Web Forms</span>
-                        <span class="tech-pill">C#</span>
-                        <span class="tech-pill">SQL Server</span>
-                        <span class="tech-pill">Entity Framework</span>
+                        <span class="tech-pill">Node.js</span>
+                        <span class="tech-pill">Express</span>
+                        <span class="tech-pill">React</span>
+                        <span class="tech-pill">TypeScript</span>
+                        <span class="tech-pill">JWT</span>
+                        <span class="tech-pill">jsPDF</span>
+                        <span class="tech-pill">Render Cloud</span>
                     </div>
                     <ul class="project-features">
-                        <li>Multi-module system design (Movies, Shows, Bookings)</li>
-                        <li>Seat booking logic & management</li>
-                        <li>Database relationship handling</li>
-                        <li>Transaction handling & data consistency</li>
+                        <li>Multi-portal architecture for State Admins, Panchayats, and Citizens.</li>
+                        <li>Two-tier hierarchical approval engine for village onboarding & citizens.</li>
+                        <li>Automated issuance for Citizenship, House Ownership (Ghar Patti), Birth & Death certificates.</li>
+                        <li>Render cloud-native deployment with dynamic PDF certificate generation.</li>
                     </ul>
-                    <p class="project-outcome"><strong>Outcome:</strong> Developed a full-stack movie ticket booking web application with dynamic data binding and complex relationship handling.</p>
-                    <a href="https://github.com/Paras2611/CineBook" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    <p class="project-outcome"><strong>Outcome:</strong> Replaced paper-driven village administration with digital public services and automated certificate issuance.</p>
+                    <div class="project-card-actions">
+                        <a href="https://github.com/Paras2611/GramEase" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
                 </div>
 
-                <!-- Project 4 -->
+                <!-- Flagship 4: Small Business Sales Manager -->
                 <div class="project-card">
-                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 10v10"/></svg>
+                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
                     <div class="project-header-row">
                         <div class="project-icon-box">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 21V5a2 2 0 0 1 2-2h11"/><path d="M14 17v4"/><path d="M14 9h7"/><path d="M19 14h2"/><path d="M14 14h1"/><path d="M5 9h2"/><path d="M5 14h4"/><path d="M9 21v-7"/><path d="M17 21v-7a2 2 0 0 1 2-2h2"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
                         </div>
-                        <h3>Furniture Production System <span class="project-year">2024</span></h3>
+                        <h3>Small Business Sales Manager <span class="project-year">2025</span></h3>
                     </div>
+                    <p class="project-subtitle" style="margin-top: -1rem; margin-bottom: 1.5rem;">Enterprise B2B CRM & Opportunity Engine</p>
                     <div class="tech-stack">
-                        <span class="tech-pill">C#</span>
-                        <span class="tech-pill">ADO.NET</span>
-                        <span class="tech-pill">MySQL</span>
+                        <span class="tech-pill">Java 21</span>
+                        <span class="tech-pill">Spring Boot 3</span>
+                        <span class="tech-pill">Spring Security</span>
+                        <span class="tech-pill">PostgreSQL</span>
+                        <span class="tech-pill">React</span>
+                        <span class="tech-pill">WebSockets (STOMP)</span>
                     </div>
                     <ul class="project-features">
-                        <li>Comprehensive Management System</li>
-                        <li>Supplier & Employee management</li>
-                        <li>Inventory tracking & Billing</li>
-                        <li>Crystal Reports analytics</li>
+                        <li>Complete B2B pipeline from lead ingestion to revenue realization.</li>
+                        <li>BANT qualification framework & automated quotation generation.</li>
+                        <li>Real-time multi-agent notification sync via STOMP WebSockets.</li>
+                        <li>Spring Security RBAC with JWT token rotation & audit trails.</li>
                     </ul>
-                    <p class="project-outcome"><strong>Outcome:</strong> Automated manual business workflows and reduced operational errors by 30%.</p>
-                    <a href="https://github.com/Paras2611/FurnitureProductionHouse/tree/main" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    <p class="project-outcome"><strong>Outcome:</strong> Scalable enterprise sales tracking platform enabling real-time lead collaboration and automated quotation workflows.</p>
+                    <div class="project-card-actions">
+                        <a href="https://github.com/Paras2611/Small_Biz_Sales_Manager" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                        <a href="https://small-biz-sales-manager.vercel.app" class="btn-live-demo" target="_blank" rel="noopener noreferrer">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                            Live Demo
+                        </a>
+                    </div>
                 </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- Java Projects Section -->
-    <section id="java-projects" style="padding-top: 0;">
-        <div class="container">
-            <h2>Java Projects</h2>
-            <div class="projects-grid">
-                
+                <!-- Flagship 5: EcoRecycle AI -->
                 <div class="project-card">
-                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.56-.88 1.79 1.79 0 0 0 .04-1.79l-4-7.33"/><path d="m14 14-3.5 6 3.5 6"/><path d="m14 4-3-3-3 3"/><path d="M3.5 9.5 7 3.5h7"/></svg>
                     <div class="project-header-row">
                         <div class="project-icon-box">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 19H4.815a1.83 1.83 0 0 1-1.57-.881 1.785 1.785 0 0 1-.004-1.784L7.196 9.5"/><path d="M11 19h8.2a1.8 1.8 0 0 0 1.56-.88 1.79 1.79 0 0 0 .04-1.79l-4-7.33"/><path d="m14 14-3.5 6 3.5 6"/><path d="m14 4-3-3-3 3"/><path d="M3.5 9.5 7 3.5h7"/></svg>
                         </div>
-                        <h3 class="large-title">Hostel Connect <span class="project-year">2024</span></h3>
+                        <h3>EcoRecycle AI <span class="project-year">2025</span></h3>
                     </div>
-                    <p class="project-subtitle" style="margin-top: -1rem; margin-bottom: 1.5rem;">Hostel Management System</p>
-                    
+                    <p class="project-subtitle" style="margin-top: -1rem; margin-bottom: 1.5rem;">Spatial Waste Intelligence & Facility Discovery</p>
                     <div class="tech-stack">
-                        <span class="tech-pill">Java</span>
-                        <span class="tech-pill">Spring Boot</span>
-                        <span class="tech-pill">REST API</span>
-                        <span class="tech-pill">MySQL</span>
-                        <span class="tech-pill">Hibernate (JPA)</span>
+                        <span class="tech-pill">Python</span>
+                        <span class="tech-pill">FastAPI</span>
+                        <span class="tech-pill">MobileNetV3</span>
+                        <span class="tech-pill">Leaflet.js</span>
+                        <span class="tech-pill">PostgreSQL</span>
+                        <span class="tech-pill">Vite</span>
                     </div>
-
                     <ul class="project-features">
-                        <li>Hostel room allocation system</li>
-                        <li>Student registration & management</li>
-                        <li>Room availability tracking</li>
-                        <li>MVC Architecture (Controller, Service, Repository)</li>
+                        <li>Computer vision-based multi-class waste material classification.</li>
+                        <li>Geospatial facility indexing and optimal distance calculation.</li>
+                        <li>Interactive Leaflet map routing to certified recycling plants.</li>
+                        <li>Carbon-offset estimation and environmental impact metrics.</li>
                     </ul>
-
-                    <p class="project-outcome"><strong>Outcome:</strong> Developed a scalable backend system that improves hostel management efficiency and reduces manual work.</p>
-                    <a href="https://github.com/Paras2611/HostelConnect" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    <p class="project-outcome"><strong>Outcome:</strong> Connected on-device computer vision classification with spatial facility discovery to optimize waste recycling logistics.</p>
+                    <div class="project-card-actions">
+                        <a href="https://github.com/Paras2611/EcoRecycle-Ai" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
                 </div>
 
-            </div>
-        </div>
-    </section>
-
-    <!-- IoT Projects Section -->
-    <section id="iot-projects" style="padding-top: 0;">
-        <div class="container">
-            <h2>IoT Projects</h2>
-            <div class="projects-grid">
-                
-                <!-- IoT Project 1 -->
+                <!-- Flagship 6: Smart Parking System -->
                 <div class="project-card">
-                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
-                    <div class="project-header-row">
-                        <div class="project-icon-box">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-                        </div>
-                        <h3 class="large-title">Smart IoT Dashboard <span class="project-year">2025</span></h3>
-                    </div>
-                    <p class="project-subtitle" style="margin-top: -1rem; margin-bottom: 1.5rem;">Temperature Analysis & Humidifier Automation</p>
-                    
-                    <div class="tech-stack">
-                        <span class="tech-pill">ESP8266 NodeMCU</span>
-                        <span class="tech-pill">Embedded C++</span>
-                        <span class="tech-pill">HTML/CSS/JS</span>
-                        <span class="tech-pill">Hardware Relays</span>
-                    </div>
-
-                    <ul class="project-features">
-                        <li>Real-time sensor monitoring (DHT11)</li>
-                        <li>Automated humidifier relay control via Wi-Fi</li>
-                        <li>Manual/Auto modes over local web dashboard</li>
-                        <li>ESP8266 Hardware-Software Communication</li>
-                    </ul>
-
-                    <p class="project-outcome"><strong>Outcome:</strong> Created an efficient environmental monitoring platform providing continuous data analysis and smart device automation.</p>
-                    <a href="https://github.com/Paras2611/SmartHome" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
-                </div>
-
-                <!-- IoT Project 2 -->
-                <div class="project-card">
-                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 0-8 0v8h8z"/></svg>
+                    <svg class="card-watermark" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
                     <div class="project-header-row">
                         <div class="project-icon-box">
                             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
                         </div>
-                        <h3 class="large-title">Smart Parking System <span class="project-year">2025</span></h3>
+                        <h3>Smart Parking System <span class="project-year">2025</span></h3>
                     </div>
-                    <p class="project-subtitle" style="margin-top: -1rem; margin-bottom: 1.5rem;">AI-Assisted Vehicle Detection</p>
-                    
+                    <p class="project-subtitle" style="margin-top: -1rem; margin-bottom: 1.5rem;">Edge AI & IoT Automated Parking</p>
                     <div class="tech-stack">
                         <span class="tech-pill">ESP32-CAM</span>
                         <span class="tech-pill">Embedded C++</span>
                         <span class="tech-pill">HTTP/HTTPS</span>
                         <span class="tech-pill">Image Processing</span>
+                        <span class="tech-pill">Edge AI</span>
                     </div>
-
                     <ul class="project-features">
-                        <li>Live image capture and streaming using ESP32-CAM</li>
-                        <li>Automated ticket price calculation & HTTP REST Integration</li>
-                        <li>Server-side image processing concept capability</li>
-                        <li>Optimized for low-bandwidth environments</li>
+                        <li>Live image capture and streaming using ESP32-CAM microcontroller.</li>
+                        <li>Automated ticket price calculation & HTTP REST integration.</li>
+                        <li>Edge AI vehicle detection & low-bandwidth optimization.</li>
+                        <li>Scalable hardware architecture for smart municipal infrastructure.</li>
                     </ul>
-
-                    <p class="project-outcome"><strong>Outcome:</strong> Developed a scalable hardware architecture to support modern AI-based parking enforcement and automation workflows.</p>
-                    <a href="https://github.com/Paras2611/SmartParkingSystem" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    <p class="project-outcome"><strong>Outcome:</strong> Deployed an automated edge-to-cloud parking detection and ticketing solution operating reliably in constrained environments.</p>
+                    <div class="project-card-actions">
+                        <a href="https://github.com/Paras2611/SmartParkingSystem" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
                 </div>
 
             </div>
+        </div>
+    </section>
+
+    <!-- Earlier Systems & Academic Archive -->
+    <section id="archive" class="archive-section">
+        <div class="container">
+            <details class="archive-accordion">
+                <summary class="archive-summary">
+                    <span>📁 Earlier Enterprise & Web Systems Archive (AgriMeds, Cine Book, LIFE App, etc.)</span>
+                    <span class="chevron">▼</span>
+                </summary>
+                <div class="archive-grid">
+                    <div class="archive-card">
+                        <div>
+                            <h4>LIFE App</h4>
+                            <span class="archive-year">2023</span>
+                            <p>Health monitoring, doctor appointment scheduling, Razorpay payments, and automated PDF/Excel health reports.</p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">ASP.NET MVC</span>
+                                <span class="tech-pill">C#</span>
+                                <span class="tech-pill">SQL Server</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Paras2611/LifeWebApp" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
+
+                    <div class="archive-card">
+                        <div>
+                            <h4>AgriMeds</h4>
+                            <span class="archive-year">2023</span>
+                            <p>Complete e-commerce platform for agricultural medicines with product, order, and user management.</p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">ASP.NET Web Forms</span>
+                                <span class="tech-pill">C#</span>
+                                <span class="tech-pill">SQL Server</span>
+                                <span class="tech-pill">Entity Framework</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Paras2611/AgriMedsWebApp" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
+
+                    <div class="archive-card">
+                        <div>
+                            <h4>Cine Book</h4>
+                            <span class="archive-year">2024</span>
+                            <p>Full-stack movie ticket booking web application with dynamic seat selection and transactional consistency.</p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">ASP.NET Web Forms</span>
+                                <span class="tech-pill">C#</span>
+                                <span class="tech-pill">SQL Server</span>
+                                <span class="tech-pill">Entity Framework</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Paras2611/CineBook" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
+
+                    <div class="archive-card">
+                        <div>
+                            <h4>Furniture Production System</h4>
+                            <span class="archive-year">2024</span>
+                            <p>Industrial business management system for supplier tracking, inventory, billing, and Crystal Reports.</p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">C#</span>
+                                <span class="tech-pill">ADO.NET</span>
+                                <span class="tech-pill">MySQL</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Paras2611/FurnitureProductionHouse/tree/main" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
+
+                    <div class="archive-card">
+                        <div>
+                            <h4>Hostel Connect</h4>
+                            <span class="archive-year">2024</span>
+                            <p>Scalable backend system for student registration, room allocations, and real-time occupancy tracking.</p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">Java</span>
+                                <span class="tech-pill">Spring Boot</span>
+                                <span class="tech-pill">MySQL</span>
+                                <span class="tech-pill">Hibernate JPA</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Paras2611/HostelConnect" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
+
+                    <div class="archive-card">
+                        <div>
+                            <h4>Smart IoT Dashboard</h4>
+                            <span class="archive-year">2025</span>
+                            <p>Environmental analysis with DHT11 temperature/humidity sensors and automated Wi-Fi relay control.</p>
+                            <div class="tech-stack">
+                                <span class="tech-pill">ESP8266 NodeMCU</span>
+                                <span class="tech-pill">Embedded C++</span>
+                                <span class="tech-pill">Relays</span>
+                            </div>
+                        </div>
+                        <a href="https://github.com/Paras2611/SmartHome" class="btn-source-code" target="_blank" rel="noopener noreferrer">Source Code</a>
+                    </div>
+                </div>
+            </details>
         </div>
     </section>
 
@@ -1715,11 +2014,14 @@
                     <a href="mailto:paras.jagadish.patil@gmail.com" class="contact-link">
                         <span>📧</span> <span class="link-text">Email</span>
                     </a>
-                    <a href="https://github.com/paras2611" target="_blank" rel="noopener noreferrer" class="contact-link">
-                        <span>💻</span> <span class="link-text">Github</span>
-                    </a>
                     <a href="https://linkedin.com/in/paraspatil2611" target="_blank" rel="noopener noreferrer" class="contact-link">
                         <span>👔</span> <span class="link-text">LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/Paras2611" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <span>💻</span> <span class="link-text">GitHub</span>
+                    </a>
+                    <a href="https://paraspatil.me" target="_blank" rel="noopener noreferrer" class="contact-link">
+                        <span>🌐</span> <span class="link-text">Portfolio</span>
                     </a>
                 </div>
             </div>
@@ -2302,7 +2604,7 @@
         projectCards.forEach(card => {
             card.addEventListener('click', (e) => {
                 // Don't open modal if button clicked
-                if (e.target.closest('.btn-source-code')) return;
+                if (e.target.closest('.btn-source-code') || e.target.closest('.btn-live-demo')) return;
 
                 // Clone content
                 modalBody.innerHTML = card.innerHTML;
@@ -2361,7 +2663,12 @@
         document.addEventListener("DOMContentLoaded", () => {
             const typewriterElement = document.getElementById('typewriter-text');
             if (typewriterElement) {
-                const titles = ['Computer Science Graduate', 'Full Stack Developer'];
+                const titles = [
+                    'Full Stack Software Engineer',
+                    'AI & Intelligent Automation',
+                    'Enterprise Systems Architect',
+                    'MCA Graduate'
+                ];
                 let titleIndex = 0;
                 let charIndex = 0;
                 let isDeleting = false;
