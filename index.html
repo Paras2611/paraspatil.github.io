@@ -538,37 +538,7 @@
             margin-bottom: 2rem;
         }
 
-        .about-text p {
-            font-size: 1.1rem;
-            margin-bottom: 1.5rem;
-            line-height: 1.8;
-        }
-
-        .executive-summary {
-            display: flex;
-            flex-direction: column;
-            gap: 1rem;
-            margin-top: 1.5rem;
-        }
-
-        .summary-item {
-            font-size: 0.96rem;
-            line-height: 1.7;
-            color: var(--ink-light);
-            padding: 0.9rem 1.25rem;
-            background: var(--card-bg);
-            border-radius: var(--radius-sm);
-            border-left: 3px solid var(--primary);
-            box-shadow: 0 4px 15px rgba(47, 62, 70, 0.03);
-            border-top: 1px solid var(--border);
-            border-right: 1px solid var(--border);
-            border-bottom: 1px solid var(--border);
-        }
-
-        .summary-item strong {
-            color: var(--ink);
-        }
-
+        .about-wrapper,
         .education-wrapper {
             display: flex;
             flex-direction: column;
@@ -597,12 +567,16 @@
             color: var(--primary);
         }
 
-        .edu-card .uni {
+        .edu-card .uni,
+        .edu-card .card-desc {
             font-size: 1rem;
             margin-bottom: 1.25rem;
+            line-height: 1.6;
+            color: var(--ink-light);
         }
 
-        .edu-card .cgpa {
+        .edu-card .cgpa,
+        .edu-card .card-badge {
             display: inline-block;
             padding: 0.45rem 1rem;
             background: var(--bg-color);
@@ -1522,19 +1496,22 @@
     <!-- About & Education (Split Layout) -->
     <section id="about">
         <div class="container split-section">
-            <div class="about-text">
+            <div class="about-wrapper">
                 <h2>About Me</h2>
-                <p>I am an <strong>MCA Graduate</strong> and Full Stack Software Engineer focused on designing responsive UI architectures, resilient REST APIs, relational/spatial database models, and local/cloud AI inference systems.</p>
-                <div class="executive-summary">
-                    <div class="summary-item">
-                        <strong>💻 Engineering Breadth:</strong> Experienced across the full software lifecycle — from designing responsive UI architectures and resilient REST APIs to relational/spatial database design, local & cloud AI inference, and cloud deployment.
-                    </div>
-                    <div class="summary-item">
-                        <strong>🧠 AI & Modern Systems:</strong> Actively building <b>Retrieval-Augmented Generation (RAG)</b> systems, computer vision pipelines (YOLOv8, MobileNet), and document verification engines.
-                    </div>
-                    <div class="summary-item">
-                        <strong>🏢 Enterprise Stack:</strong> Strong fundamentals in <b>.NET (C#)</b>, <b>Java (Spring Boot 3)</b>, and <b>Python (FastAPI)</b> with multi-tenant relational schemas (PostgreSQL, SQL Server).
-                    </div>
+                <div class="edu-card">
+                    <h3>Engineering Breadth</h3>
+                    <p class="card-desc">Experienced across the full software lifecycle — from designing responsive UI architectures and resilient REST APIs to relational/spatial database design, local & cloud AI inference, and cloud deployment.</p>
+                    <span class="card-badge">Full Lifecycle Engineering</span>
+                </div>
+                <div class="edu-card">
+                    <h3>AI & Modern Systems</h3>
+                    <p class="card-desc">Actively building grounded Retrieval-Augmented Generation (RAG) systems, computer vision pipelines (YOLOv8, MobileNet), and document verification engines.</p>
+                    <span class="card-badge">RAG & Computer Vision</span>
+                </div>
+                <div class="edu-card">
+                    <h3>Enterprise Stack</h3>
+                    <p class="card-desc">Strong fundamentals in .NET (C#), Java (Spring Boot 3), and Python (FastAPI) with multi-tenant relational schemas (PostgreSQL, SQL Server).</p>
+                    <span class="card-badge">.NET • Spring Boot • FastAPI</span>
                 </div>
             </div>
             
