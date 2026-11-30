@@ -23,7 +23,7 @@
 - 💻 **Engineering Breadth:** Experienced across the full software lifecycle — from designing responsive UI architectures and resilient REST APIs to relational/spatial database design, local & cloud AI inference, and cloud deployment.
 - 🧠 **AI & Modern Systems:** Actively building **Retrieval-Augmented Generation (RAG)** systems, computer vision pipelines (YOLOv8, MobileNet), and document verification engines.
 - 🏢 **Enterprise Stack:** Strong fundamentals in **.NET (C#)**, **Java (Spring Boot 3)**, and **Python (FastAPI)** with multi-tenant relational schemas (PostgreSQL, SQL Server).
-- 🎓 **Academic Excellence:** Bachelor of Computer Science (**CGPA: 9.06**, Distinction) & Master of Computer Applications (RIT, **CGPA: 8.38**).
+- 🎓 **Academic Excellence:** Bachelor of Computer Science (**CGPA: 9.06**, Distinction) & Master of Computer Applications (RIT, **CGPA: 8.77**, 2025 – 2027).
 
 ---
 
